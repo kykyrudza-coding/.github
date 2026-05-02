@@ -1,12 +1,88 @@
-## Hi there 👋
+# kykyrudza-coding
 
-<!--
+Місце, де я зберігаю свої проєкти, експерименти та робочі напрацювання.
 
-**Here are some ideas to get you started:**
+---
 
-🙋‍♀️ A short introduction - what is your organization all about?
-🌈 Contribution guidelines - how can the community get involved?
-👩‍💻 Useful resources - where can the community find your docs? Is there anything else the community should know?
-🍿 Fun facts - what does your team eat for breakfast?
-🧙 Remember, you can do mighty things with the power of [Markdown](https://docs.github.com/github/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
--->
+## Хто я
+
+Розробник, який працює з backend і fullstack задачами.
+Основний фокус — веб і серверна логіка, але не обмежуюсь одним стеком.
+
+Мені цікаво будувати системи, а не просто писати код.
+
+---
+
+## Основний фокус
+
+* Backend розробка (API, логіка, архітектура)
+* Веб-додатки (fullstack)
+* Робота з базами даних
+* Побудова структурованих проєктів
+
+---
+
+## Стек
+
+### Основа
+
+```
+PHP (Laravel)
+JavaScript / TypeScript
+```
+
+### Додатково використовую
+
+```
+Node.js
+React
+Rust
+Java
+Python
+```
+
+### Бази даних
+
+```
+MySQL
+PostgreSQL
+SQLite
+```
+
+### Інструменти
+
+```
+Docker
+Git
+```
+
+---
+
+## Що тут є
+
+* pet-проєкти
+* API сервіси
+* fullstack додатки
+* експерименти з різними мовами та підходами
+
+---
+
+## Як я працюю
+
+* пишу код з акцентом на читабельність
+* думаю про структуру, а не тільки про “щоб працювало”
+* не боюсь нових технологій
+* швидко вчусь і застосовую на практиці
+
+---
+
+## Примітка
+
+Ця організація — це процес росту.
+Тут є як хороші рішення, так і речі, які з часом будуть переписані.
+
+---
+
+## Контакт
+
+Telegram: [https://t.me/kykyrudza](https://t.me/kykyrudza)
