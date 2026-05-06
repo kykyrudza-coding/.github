@@ -86,3 +86,4 @@ Git
 ## Контакт
 
 Telegram: [https://t.me/kykyrudza](https://t.me/kykyrudza)
+LeetCode: [https://leetcode.com/u/kykyrudza/](https://leetcode.com/u/kykyrudza/)
